@@ -9,11 +9,11 @@
 - [x] **ruff 린트 통과** — ruff check, ruff format
 
 ## P2: Node.js 인증 API (중요)
-- [ ] **Node 프로젝트 초기 설정** — node-api/ 구조 생성, 의존성 설치
-- [ ] **User 모델 구현** — id, email, password(해시) 필드
-- [ ] **인증 API** — POST /auth/register, POST /auth/login, GET /auth/me
-- [ ] **Jest 테스트 작성** — 각 엔드포인트 성공/실패/엣지케이스
-- [ ] **ESLint 통과** — eslint 에러 없음
+- [x] **Node 프로젝트 초기 설정** — node-api/ 구조 생성, 의존성 설치
+- [x] **User 모델 구현** — id, email, password(해시) 필드
+- [x] **인증 API** — POST /auth/register, POST /auth/login, GET /auth/me
+- [x] **Jest 테스트 작성** — 각 엔드포인트 성공/실패/엣지케이스
+- [x] **ESLint 통과** — eslint 에러 없음
 
 ## P3: Frontend 연동 (시간 되면)
 - [ ] **HTML 기본 구조** — index.html, Todo 목록/추가/삭제 UI
