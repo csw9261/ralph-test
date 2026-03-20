@@ -1,0 +1,10 @@
+[lint]
+select = ["E", "F", "W", "I"]
+ignore = []
+
+[lint.per-file-ignores]
+"manage.py" = ["F401"]
+"*/migrations/*.py" = ["E501"]
+
+[format]
+quote-style = "double"
