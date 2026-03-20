@@ -1,0 +1,30 @@
+# Claude Code
+.claude/settings.local.json
+
+# Ralph 런타임
+.ralph/.iteration_count
+.ralph/.pipeline_lock
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Node
+node_modules/
+npm-debug.log*
+
+# 환경변수
+.env
+
+# 로그
+logs/
+*.log
+
+# OS
+.DS_Store
