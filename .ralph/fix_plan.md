@@ -16,9 +16,11 @@
 - [x] **ESLint 통과** — eslint 에러 없음
 
 ## P3: Frontend 연동 (시간 되면)
-- [ ] **HTML 기본 구조** — index.html, Todo 목록/추가/삭제 UI
-- [ ] **Django API 연동** — fetch로 Todo CRUD 연동
-- [ ] **Node API 연동** — 로그인/회원가입 폼 연동
+- [x] **HTML 기본 구조** — index.html, Todo 목록/추가/삭제 UI
+- [x] **Django API 연동** — fetch로 Todo CRUD 연동
+- [x] **Node API 연동** — 로그인/회원가입 폼 연동
 
 ## 진행 로그
-(Ralph가 자동으로 기록)
+- 2026-03-20: P1 Django Todo API 완료 (pytest 15/15, ruff 통과)
+- 2026-03-20: P2 Node.js 인증 API 완료 (jest 11/11, eslint 통과)
+- 2026-03-20: P3 Frontend 완료 (index.html + app.js)
