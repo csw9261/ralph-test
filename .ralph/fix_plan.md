@@ -15,10 +15,16 @@
 - [x] **Jest 테스트 작성** — 각 엔드포인트 성공/실패/엣지케이스
 - [x] **ESLint 통과** — eslint 에러 없음
 
-## P3: Frontend 연동 (시간 되면)
-- [x] **HTML 기본 구조** — index.html, Todo 목록/추가/삭제 UI
-- [x] **Django API 연동** — fetch로 Todo CRUD 연동
-- [x] **Node API 연동** — 로그인/회원가입 폼 연동
+## P3: Frontend 개선 (구체적 기능 구현)
+- [x] **프론트엔드 서버** — Node.js(3000)에서 frontend/ 디렉토리 정적 파일 서빙 추가. `http://172.25.158.128:3000` 으로 접근 가능하게
+- [x] **회원가입** — 이메일/비밀번호 입력 → Node API POST /auth/register 호출 → 성공 시 자동 로그인
+- [x] **로그인** — 이메일/비밀번호 입력 → Node API POST /auth/login 호출 → JWT 토큰 localStorage 저장 → Todo 화면으로 전환
+- [x] **로그아웃** — localStorage 토큰 삭제 → 로그인 화면으로 전환
+- [x] **Todo 목록** — 페이지 로드 시 Django API GET /todos/ 호출 → 화면에 렌더링. 완료 항목은 취소선 표시
+- [x] **Todo 추가** — 입력창에 내용 입력 후 추가 버튼 또는 Enter → POST /todos/ 호출 → 목록 즉시 갱신
+- [x] **Todo 완료 토글** — 체크박스 클릭 → PATCH /todos/:id/ {completed: true/false} 호출 → 취소선 즉시 반영
+- [x] **Todo 삭제** — 삭제 버튼 클릭 → DELETE /todos/:id/ 호출 → 목록에서 즉시 제거
+- [x] **에러 처리** — API 호출 실패 시 화면에 에러 메시지 표시. 비로그인 상태에서 Todo 접근 시 로그인 화면으로 이동
 
 ## 진행 로그
 - 2026-03-20: P1 Django Todo API 완료 (pytest 15/15, ruff 통과)
